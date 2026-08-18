@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nimra Ashraf · Front End Developer</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" />
+
+  <!-- External CSS -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- ===== NAVIGATION ===== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#" class="logo">&lt;Nimra.dev /&gt;</a>
+      <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle menu">
+        <i class="fas fa-bars"></i>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#resume" class="nav-link">Experience</a></li>
+        <li><a href="#contact" class="btn-contact nav-link">Contact Me</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="home">
+    <div class="hero-container">
+      <div class="hero-content">
+        <div class="hero-badge">
+          <span class="status-dot"></span>
+          Available for Opportunities
+        </div>
+        <h1 class="hero-title">
+          Hi, I'm <span>Nimra Ashraf</span><br>
+          Front-End Developer
+        </h1>
+        <p class="hero-subtitle">
+          I craft <strong>beautiful, responsive web experiences</strong> with clean code and modern design.
+          Based in <strong>Nankana Sahib, Pakistan</strong> — passionate about turning ideas into interactive reality.
+        </p>
+        <div class="hero-buttons">
+          <a href="#projects" class="btn btn-primary">
+            <i class="fas fa-rocket"></i> Explore My Work
+          </a>
+          <a href="#contact" class="btn btn-outline">
+            <i class="fas fa-comment-dots"></i> Let's Connect
+          </a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-avatar-wrapper">
+          <div class="hero-avatar">
+            <i class="fas fa-laptop-code"></i>
+          </div>
+        </div>
+        <div class="floating-card top-right">
+          <i class="fas fa-map-marker-alt" style="color: #3b82f6;"></i>
+          <span>Nankana Sahib, PK</span>
+        </div>
+        <div class="floating-card bottom-left">
+          <i class="fas fa-graduation-cap" style="color: #2563eb;"></i>
+          <span>CS Student</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT ===== -->
+  <section id="about">
+    <div class="section-container">
+      <div class="section-header">
+        <div class="section-label">About Me</div>
+        <h2 class="section-title">Behind the Code</h2>
+        <p class="section-subtitle">Get to know the developer behind the pixels</p>
+      </div>
+      <div class="about-grid">
+        <div class="about-text">
+          <h3>Turning <span class="highlight">Ideas</span> into Interactive Reality</h3>
+          <p>
+            I'm a passionate <strong>Front-End Developer</strong> and <strong>Computer Science student</strong>
+            dedicated to building high-performance, accessible web applications. I specialize in
+            modern JavaScript, React, and CSS architecture to create seamless user experiences.
+          </p>
+          <p>
+            When I'm not coding, I'm exploring new technologies, contributing to personal projects,
+            and continuously expanding my skillset in the ever-evolving world of web development.
+          </p>
+          <div class="stats-grid">
+            <div class="stat-card">
+              <div class="stat-icon">💻</div>
+              <div class="stat-number">8+</div>
+              <div class="stat-label">Projects Built</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-icon">📱</div>
+              <div class="stat-number">100%</div>
+              <div class="stat-label">Responsive</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-icon">🚀</div>
+              <div class="stat-number">2+</div>
+              <div class="stat-label">Years Coding</div>
+            </div>
+          </div>
+        </div>
+        <div class="about-visual">
+          <h3 style="font-size: 1.2rem; font-family:'Space Grotesk', sans-serif; margin-bottom: 4px; color: var(--text-primary);">Technologies & Tools</h3>
+          <p style="color: var(--text-secondary); font-size: 0.9rem; margin-bottom: 4px;">My development arsenal</p>
+          <div class="skill-tags">
+            <span class="skill-tag"><i class="fab fa-html5" style="color: #e34f26;"></i> HTML5</span>
+            <span class="skill-tag"><i class="fab fa-css3-alt" style="color: #1572b6;"></i> CSS3</span>
+            <span class="skill-tag"><i class="fab fa-js" style="color: #f7df1e;"></i> JavaScript</span>
+            <span class="skill-tag"><i class="fab fa-react" style="color: #61dafb;"></i> React.js</span>
+            <span class="skill-tag"><i class="fab fa-bootstrap" style="color: #7952b3;"></i> Bootstrap</span>
+            <span class="skill-tag"><i class="fas fa-wind" style="color: #38bdf8;"></i> Tailwind CSS</span>
+            <span class="skill-tag"><i class="fab fa-git-alt" style="color: #f05032;"></i> Git / GitHub</span>
+            <span class="skill-tag"><i class="fab fa-figma" style="color: #a259ff;"></i> Figma</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PROJECTS ===== -->
+  <section id="projects">
+    <div class="section-container">
+      <div class="section-header">
+        <div class="section-label">Portfolio</div>
+        <h2 class="section-title">Featured Creations</h2>
+        <p class="section-subtitle">Showcasing my best work and creative solutions</p>
+      </div>
+      <div class="projects-grid">
+        <!-- Project 1 -->
+        <div class="project-card">
+          <div class="project-image"><i class="fas fa-calculator"></i></div>
+          <div class="project-content">
+            <h3>Professional Calculator</h3>
+            <p>A precision-focused calculator with glassmorphism design, dark mode, and full keyboard support with history feature.</p>
+            <div class="project-tech"><span>HTML5</span><span>CSS3</span><span>JavaScript</span></div>
+            <div class="project-links">
+              <a href="https://github.com/Nim72-0" target="_blank"><i class="fab fa-github"></i> Source Code</a>
+            </div>
+          </div>
+        </div>
+        <!-- Project 2 -->
+        <div class="project-card">
+          <div class="project-image"><i class="fas fa-images"></i></div>
+          <div class="project-content">
+            <h3>Interactive Image Gallery</h3>
+            <p>A dynamic gallery with real-time filtering, lightbox preview, smooth animations, and responsive masonry layout.</p>
+            <div class="project-tech"><span>HTML5</span><span>CSS3</span><span>JavaScript</span></div>
+            <div class="project-links">
+              <a href="https://github.com/Nim72-0" target="_blank"><i class="fab fa-github"></i> Source Code</a>
+            </div>
+          </div>
+        </div>
+        <!-- Project 3 -->
+        <div class="project-card">
+          <div class="project-image"><i class="fas fa-globe"></i></div>
+          <div class="project-content">
+            <h3>Personal Portfolio</h3>
+            <p>This portfolio you're viewing! Built with modern design, smooth animations, full responsiveness, and interactive elements.</p>
+            <div class="project-tech"><span>HTML5</span><span>CSS3</span><span>JavaScript</span></div>
+            <div class="project-links">
+              <a href="https://github.com/Nim72-0" target="_blank"><i class="fab fa-github"></i> Source Code</a>
+            </div>
+          </div>
+        </div>
+        <!-- Project 4 -->
+        <div class="project-card">
+          <div class="project-image"><i class="fas fa-music"></i></div>
+          <div class="project-content">
+            <h3>Music Player</h3>
+            <p>A fully functional music player with playlist management, progress bar, volume control, and beautiful dark theme UI with smooth animations.</p>
+            <div class="project-tech"><span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>Audio API</span></div>
+            <div class="project-links">
+              <a href="https://github.com/Nim72-0" target="_blank"><i class="fab fa-github"></i> Source Code</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== RESUME ===== -->
+  <section id="resume">
+    <div class="section-container">
+      <div class="section-header">
+        <div class="section-label">Experience</div>
+        <h2 class="section-title">Education & Journey</h2>
+        <p class="section-subtitle">The path that shaped my skills</p>
+      </div>
+      <div class="timeline">
+        <div class="timeline-item">
+          <div class="timeline-icon"><i class="fas fa-briefcase"></i></div>
+          <div class="timeline-content">
+            <div class="timeline-date">2024 — Present</div>
+            <h3>Freelance Front-End Developer</h3>
+            <h4>Self-Employed · Nankana Sahib</h4>
+            <p>Designing and developing custom responsive websites and web applications for clients. Specializing in modern UI/UX with clean, maintainable code.</p>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-icon"><i class="fas fa-graduation-cap"></i></div>
+          <div class="timeline-content">
+            <div class="timeline-date">2023 — Present</div>
+            <h3>BS Computer Science</h3>
+            <h4>University · Nankana Sahib</h4>
+            <p>Pursuing a degree in Computer Science with focus on Software Engineering, Web Systems Architecture, and User Interface Design.</p>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-icon"><i class="fas fa-book-open"></i></div>
+          <div class="timeline-content">
+            <div class="timeline-date">2022 — 2023</div>
+            <h3>Self-Taught Web Development</h3>
+            <h4>Online Learning · Remote</h4>
+            <p>Embarked on the web development journey through online platforms. Mastered HTML, CSS, JavaScript fundamentals and built first portfolio projects.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section id="contact">
+    <div class="section-container">
+      <div class="section-header">
+        <div class="section-label">Connect</div>
+        <h2 class="section-title">Let's Work Together</h2>
+        <p class="section-subtitle">Have an exciting project? I'd love to hear about it!</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <a href="mailto:nimraashraf646@gmail.com" class="contact-item">
+            <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+            <div><h4>Email</h4><p>nimraashraf646@gmail.com</p></div>
+          </a>
+          <a href="https://github.com/Nim72-0" target="_blank" class="contact-item">
+            <div class="contact-icon"><i class="fab fa-github"></i></div>
+            <div><h4>GitHub</h4><p>github.com/Nim72-0</p></div>
+          </a>
+          <a href="https://app.netlify.com/teams/nimraashraf646" target="_blank" class="contact-item">
+            <div class="contact-icon"><i class="fas fa-rocket"></i></div>
+            <div><h4>Netlify</h4><p>Netlify Dashboard</p></div>
+          </a>
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fas fa-location-dot"></i></div>
+            <div><h4>Location</h4><p>Nankana Sahib, Pakistan</p></div>
+          </div>
+        </div>
+        <form class="contact-form" id="contactForm">
+          <div class="form-group">
+            <label for="name">Your Name</label>
+            <input type="text" id="name" placeholder="John Doe" required>
+          </div>
+          <div class="form-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" placeholder="john@example.com" required>
+          </div>
+          <div class="form-group">
+            <label for="message">Your Message</label>
+            <textarea id="message" placeholder="Tell me about your project idea..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary" style="width:100%; justify-content:center; padding: 16px;">
+            <i class="fas fa-paper-plane"></i> Send Message
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer>
+    <div class="footer-social">
+      <a href="https://github.com/Nim72-0" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+      <a href="https://app.netlify.com/teams/nimraashraf646" target="_blank" aria-label="Netlify"><i class="fas fa-rocket"></i></a>
+      <a href="mailto:nimraashraf646@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+      <a href="#" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+      <a href="#" target="_blank" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+    </div>
+    <p>&copy; 2026 Nimra Ashraf · Crafted with <span class="heart">❤️</span> in Nankana Sahib</p>
+  </footer>
+
+  <!-- Scroll to Top -->
+  <button class="scroll-top" id="scrollTopBtn" aria-label="Scroll to top">
+    <i class="fas fa-arrow-up"></i>
+  </button>
+
+  <!-- External JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>
